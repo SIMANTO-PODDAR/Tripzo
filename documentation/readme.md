@@ -14,7 +14,7 @@ This documentation system describes the actual implementation of the Tripzo appl
 ## Documentation Sections
 
 | Section | Directory | Description |
-|---|---|---|
+| --- | --- | --- |
 | [Project Overview](./01-project-overview/README.md) | `01-project-overview/` | Platform summary, technology stack, and directory structure |
 | [Architecture](./02-architecture/README.md) | `02-architecture/` | Application architecture, routing, authentication, and data flow |
 | [Setup and Configuration](./03-setup-and-configuration/README.md) | `03-setup-and-configuration/` | Installation, environment variables, and development workflow |
